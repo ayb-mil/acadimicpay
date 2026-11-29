@@ -20,13 +20,6 @@ const HeroScene = dynamic(() => import("./_hub/HeroScene"), { ssr: false });
    CONSTANTES À ÉDITER — tout est ici, rien de dispersé dans le JSX.
    ══════════════════════════════════════════════════════════════════════════ */
 
-/** Bloc « À propos ». */
-const ABOUT = {
-  name: "Ayoub El Mqarta",
-  // Même portrait que la page Confiance d'acadpay.me et que /presentations.
-  photo: "/images/ayoub-el-mqarta.jpg",
-};
-
 type Domain = "mechanics" | "electricity" | "chemistry" | "nuclear" | "optics";
 
 /** Métadonnées communes aux trois langues (les titres sont dans `content`). */
@@ -922,24 +915,6 @@ export default function SimulationsPage() {
                     </a>
                     <p className="text-sm text-[#8C9CC0] lg:text-end">{t.pricing.payment}</p>
                   </div>
-                </div>
-              </div>
-            </Reveal>
-          </section>
-
-          {/* ─────────── À propos ─────────── */}
-          <section className="relative mx-auto max-w-7xl px-4 pt-24 sm:px-6">
-            <SectionHead eyebrow={t.about.eyebrow} title={t.about.title} />
-            <Reveal>
-              <div className={`${GLASS} mt-8 flex flex-col gap-6 p-7 sm:flex-row sm:items-center`}>
-                <div className="relative h-24 w-24 shrink-0">
-                  <div aria-hidden="true" className="absolute -inset-1 rounded-full bg-gradient-to-br from-[#22E4D9] to-[#9B7BFF] opacity-80 blur-[2px]" />
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={ABOUT.photo} alt={t.about.photoAlt} className="relative h-24 w-24 rounded-full border-2 border-[#05080F] object-cover" />
-                </div>
-                <div className="min-w-0">
-                  <p className={`${DISPLAY} text-xl font-bold`}>{ABOUT.name}</p>
-                  <p className="mt-2 max-w-2xl text-base leading-relaxed text-[#A9B6D3]">{t.about.text}</p>
                 </div>
               </div>
             </Reveal>

@@ -71,13 +71,6 @@ const OFFERS = {
  */
 const SHOW_REVIEWS = false;
 
-/** Bloc « À propos ». `photo` vide → emplacement gris affiché. */
-const ABOUT = {
-  name: "Ayoub El Mqarta",
-  // Même portrait que la page Confiance d'acadpay.me.
-  photo: "/images/ayoub-el-mqarta.jpg",
-};
-
 /* ══════════════════════════════════════════════════════════════════════════
    CONTENU — trois langues parallèles. Aucune chaîne en dur dans le JSX.
    ══════════════════════════════════════════════════════════════════════════ */
@@ -1126,41 +1119,6 @@ export default function PresentationsPage() {
               </ul>
             </section>
           )}
-
-          {/* ─────────── À propos ─────────── */}
-          <section className="mx-auto max-w-6xl px-4 pt-14 sm:px-6">
-            <Reveal>
-              <h2 className="text-xl font-bold">{t.about.title}</h2>
-              <div className={`${card} mt-4 flex flex-col gap-5 p-6 shadow-sm sm:flex-row sm:items-center`}>
-                {/* nom + photo */}
-                <div className="relative shrink-0">
-                  <div
-                    aria-hidden="true"
-                    className="absolute -inset-1 rounded-full bg-gradient-to-br from-[#2DD4CF] to-[#8B7CF6] opacity-40 blur-md"
-                  />
-                  {ABOUT.photo ? (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img
-                      src={ABOUT.photo}
-                      alt={t.about.photoAlt}
-                      className="relative h-20 w-20 rounded-full object-cover ring-2 ring-white"
-                    />
-                  ) : (
-                    <div
-                      aria-hidden="true"
-                      className="relative flex h-20 w-20 items-center justify-center rounded-full border border-dashed border-[#E6E9F2] bg-[#F7F8FC] text-[10px] font-semibold text-[#5B6472] ring-2 ring-white"
-                    >
-                      photo
-                    </div>
-                  )}
-                </div>
-                <div className="min-w-0">
-                  <p className="text-base font-bold">{ABOUT.name}</p>
-                  <p className="mt-1 text-sm leading-relaxed text-[#5B6472]">{t.about.text}</p>
-                </div>
-              </div>
-            </Reveal>
-          </section>
 
           {/* ─────────── FAQ ─────────── */}
           <section className="mx-auto max-w-6xl px-4 pt-14 sm:px-6">
